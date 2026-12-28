@@ -1,0 +1,25 @@
+dnsrecords/README.md
+  s_10cb48f4183bbe::t_292a02ea408cec 240-242
+dnsrecords/jobs/dnsrecords_lexicon.py
+  s_10cb48f4183bbe::t_df7f273e1fc05f 15,20,31,33-36,269-275,321,326-327,358-360,363-367,373,377,434,439,459,470,488-498,513,544-546,578,584-585,587,605-607,652-654,674
+AGENTS.md
+  s_10cb48f4183bbe::t_292a02ea408cec 124
+tests/test_dnsrecords_lexicon.py
+  s_10cb48f4183bbe::t_cc2de5c7ed683a 8,776-782,822-823,833-843,884,887,892,905,907,910,914-1023
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "aa5ab303fb929c5f44d9804e8e12ea7cd02a8fa9",
+  "prompts": {},
+  "sessions": {
+    "s_10cb48f4183bbe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b4531cad-937b-431a-b606-7c58743f2560",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "AGASSEAU Alexandre <alexandre.agasseau@youkyi.fr>"
+    }
+  }
+}
