@@ -1,0 +1,30 @@
+tests/test_dnsrecords_lexicon.py
+  s_10cb48f4183bbe::t_3b126652600d1e 837-838,956-966,968-973,975-1032
+  s_10cb48f4183bbe::t_a256bfcc1e0cde 967,974
+  s_10cb48f4183bbe::t_73e86ba82c4a59 8,1033
+  s_10cb48f4183bbe::t_dd26f4f7b9433e 1034-1035
+dnsrecords/README.md
+  s_10cb48f4183bbe::t_a256bfcc1e0cde 240
+dnsrecords/jobs/dnsrecords_lexicon.py
+  s_10cb48f4183bbe::t_3b126652600d1e 31-32,274-281,283-289,292-295,381-382,473,554-565,581,583-584,595,605,626-627,679-681
+  s_10cb48f4183bbe::t_2b835436bf083a 271-273,282,290-291,383
+  s_10cb48f4183bbe::t_ca8ee61b6d0c6f 682-683
+AGENTS.md
+  s_10cb48f4183bbe::t_a256bfcc1e0cde 124
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "446cdac322721c4a9bbe6cda7bb5cd8faf4b46e9",
+  "prompts": {},
+  "sessions": {
+    "s_10cb48f4183bbe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b4531cad-937b-431a-b606-7c58743f2560",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "AGASSEAU Alexandre <alexandre.agasseau@youkyi.fr>"
+    }
+  }
+}
