@@ -1,0 +1,75 @@
+cloudflare/README.md
+  s_10cb48f4183bbe::t_80857892d67e93 329,336,388,402,411,537-540
+cloudflare/jobs/cf-edge-ban-rule.py
+  s_b09cb4195d4925::t_115bee66cae722 139-140,143,161,185
+cloudflare/jobs/cf-manage-aop-certs.py
+  s_10cb48f4183bbe::t_22afe4891af8a9 125-127
+cloudflare/ui/locales/ar.json
+  s_b09cb4195d4925::t_5a4e4f7bef1806 218-219,255
+cloudflare/ui/locales/bn.json
+  s_b09cb4195d4925::t_1bbf5544dcbe96 218-219,255
+cloudflare/ui/locales/br.json
+  s_b09cb4195d4925::t_d2977ec3b4ed00 218-219,255
+cloudflare/ui/locales/de.json
+  s_b09cb4195d4925::t_ce219daaf08c5c 218-219,255
+cloudflare/ui/locales/en.json
+  s_b09cb4195d4925::t_6a86df901acbf0 218-219,255
+cloudflare/ui/locales/es.json
+  s_b09cb4195d4925::t_f819890d1f0422 218-219,255
+cloudflare/ui/locales/fr.json
+  s_b09cb4195d4925::t_6919b622b7d3c4 218-219,255
+cloudflare/ui/locales/hi.json
+  s_b09cb4195d4925::t_34cf7f18c2d743 218-219,255
+cloudflare/ui/locales/id.json
+  s_b09cb4195d4925::t_c30274cd8113d6 218-219,255
+cloudflare/ui/locales/it.json
+  s_b09cb4195d4925::t_3ba2cb64bf45b4 218-219,255
+cloudflare/ui/locales/ja.json
+  s_b09cb4195d4925::t_da4126f6d26b47 218-219,255
+cloudflare/ui/locales/ko.json
+  s_b09cb4195d4925::t_eed9b61c129b92 218-219,255
+cloudflare/ui/locales/pl.json
+  s_b09cb4195d4925::t_9c30086a3f180c 218-219,255
+cloudflare/ui/locales/pt.json
+  s_b09cb4195d4925::t_0c9e49d02a131c 218-219,255
+cloudflare/ui/locales/ru.json
+  s_b09cb4195d4925::t_26e9ec84c33ae6 218-219,255
+cloudflare/ui/locales/tl.json
+  s_b09cb4195d4925::t_8cc04239784ec0 218-219,255
+cloudflare/ui/locales/tr.json
+  s_b09cb4195d4925::t_04de54990b630e 218-219,255
+cloudflare/ui/locales/tw.json
+  s_b09cb4195d4925::t_dab5e40daf9e67 218-219,255
+cloudflare/ui/locales/ur.json
+  s_b09cb4195d4925::t_796da02999aac5 218-219,255
+cloudflare/ui/locales/zh.json
+  s_b09cb4195d4925::t_a3c1586c0f0e1e 218-219,255
+tests/test_cloudflare_aop_certs.py
+  s_b09cb4195d4925::t_0b1980f995a6d8 252-253,265-279,611-613
+tests/test_cloudflare_ban_rule.py
+  s_10cb48f4183bbe::t_64129bd0c7b637 466,471-473,477,479,485-501,504,510
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "609634aedcb3f67f58fbfbe03b622fd08738ac71",
+  "prompts": {},
+  "sessions": {
+    "s_10cb48f4183bbe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b4531cad-937b-431a-b606-7c58743f2560",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "AGASSEAU Alexandre <alexandre.agasseau@youkyi.fr>"
+    },
+    "s_b09cb4195d4925": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d6c4d4df-b06f-4e23-9956-1ee582a2150f",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "AGASSEAU Alexandre <alexandre.agasseau@youkyi.fr>"
+    }
+  }
+}
