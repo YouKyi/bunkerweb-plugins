@@ -1,0 +1,43 @@
+.github/workflows/tests.yml
+  s_b09cb4195d4925::t_29abc8f968f9ce 136
+.tests/cloudflare.sh
+  s_b09cb4195d4925::t_000719f8d40450 188-189,206,214
+.tests/cloudflare/daily.py
+  s_b09cb4195d4925::t_2c1c80fddd2771 17,26-28,32
+cloudflare/README.md
+  s_b09cb4195d4925::t_a320a13fafc0cc 90,133,148-149,155-158,267-268,320-334,373-374
+cloudflare/cloudflare.lua
+  s_b09cb4195d4925::t_6d421c4706e054 120,123-126,149-154,166,168-169,171,204,220-225,238-242,266-271
+cloudflare/confs/server-http/cloudflare-ssl.conf
+  s_b09cb4195d4925::t_abcdf27ba6046d 2-3,10-18
+cloudflare/jobs/cf-aop-ca-download.py
+  s_b09cb4195d4925::t_6d2dcbefc5f235 3,6,18,31-32,36-64,84-90,99-107,110,119-135
+cloudflare/jobs/cf-manage-origin-certs.py
+  s_b09cb4195d4925::t_1447c09d73bb18 24,136-138,158-159,174-181,199-205,255,260-261,272-273
+cloudflare/jobs/cf-trusted-ips-download.py
+  s_b09cb4195d4925::t_1a18d63cc256e8 5,77-79,93,102-104,107-108,110-112,123-124
+cloudflare/jobs/cloudflare_helpers.py
+  s_b09cb4195d4925::t_8f2ce77382afc2 88,92-98
+cloudflare/plugin.json
+  s_b09cb4195d4925::t_aba69d8267983b 228
+tests/test_cloudflare_jobs.py
+  s_b09cb4195d4925::t_ffa8dd43480e32 130,303-319,348-378,510-511,521-529,531
+tests/test_cloudflare_ranges.py
+  s_b09cb4195d4925::t_abf6aa7db28385 9,20,106-107,127,132,137,140,176-196,245-365,369,382-383
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "79e93fdabdf396bad3df5bd9df0ca6815e0dc026",
+  "prompts": {},
+  "sessions": {
+    "s_b09cb4195d4925": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d6c4d4df-b06f-4e23-9956-1ee582a2150f",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "AGASSEAU Alexandre <alexandre.agasseau@youkyi.fr>"
+    }
+  }
+}
