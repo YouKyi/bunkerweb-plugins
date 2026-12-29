@@ -1,0 +1,43 @@
+dnsrecords/README.md
+  s_6526838c75970a::t_d15168360fef2c 60-63
+  s_6526838c75970a::t_4a0edccb0bab57 59,94
+tests/test_dnsrecords_lexicon.py
+  s_6526838c75970a::t_64ea857d17355f 641
+  s_6526838c75970a::t_a0b22c0c52ca0a 621
+  s_6526838c75970a::t_46f56554dde212 994
+  s_6526838c75970a::t_882ee07b5240ab 978-993,995-1044
+.tests/dnsrecords.sh
+  s_6526838c75970a::t_e97cc3036cb106 187,289,291
+AGENTS.md
+  s_eded75cac9d206::t_ea65dc11d21ed0 124
+dnsrecords/jobs/dnsrecords_lexicon.py
+  s_6526838c75970a::t_937144865dc1cb 39-40,326-341,514-515,528-534,536,579-580,596,609,614,624
+dnsrecords/jobs/dnsrecords_rfc2136.py
+  s_6526838c75970a::t_7771d95a372881 217-218,220-224
+tests/test_dnsrecords_rfc2136.py
+  s_6526838c75970a::t_3a8567e2a0dec7 486-509
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "244400adf66536c4ad59fc4547dd44f179405da2",
+  "prompts": {},
+  "sessions": {
+    "s_6526838c75970a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b40da219-8a86-427b-8615-f6cb0f394ad7",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "AGASSEAU Alexandre <alexandre.agasseau@youkyi.fr>"
+    },
+    "s_eded75cac9d206": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6cdcba4c-98b3-4741-8ee1-fa4dbf06b29a",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "AGASSEAU Alexandre <alexandre.agasseau@youkyi.fr>"
+    }
+  }
+}
