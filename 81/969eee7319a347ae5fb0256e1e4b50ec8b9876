@@ -1,0 +1,151 @@
+.github/workflows/tests.yml
+  s_eded75cac9d206::t_0750c360920f49 137-138
+.pre-commit-config.yaml
+  s_eded75cac9d206::t_28ce9791bb739b 68
+.tests/cloudflare.sh
+  s_eded75cac9d206::t_a8f3b5a5537e5b 52-76,119,121,125-130,133,136-499
+.tests/cloudflare/cf-api-mock/app.py
+  s_eded75cac9d206::t_bab345d71d43fe 4-9,13-22,28,31-34,42-78,81-83,86-201,206-207,215-216,219,228-256,259-273,275-278,282,284-285,287,291,299-302,310
+.tests/cloudflare/cfips-mock.conf
+  s_eded75cac9d206::t_ce79a40c9f4040 8-14,16
+.tests/cloudflare/docker-compose.yml
+  s_eded75cac9d206::t_3c556bb4143a9a 19,31-32,44,48,50,52-78,103-108,110-112,116,124,127-128,134,136-137,144,146-147,152-173
+.tests/cloudflare/replay.py
+  s_eded75cac9d206::t_619106a8914b19 1-57
+.tests/cloudflare/status.py
+  s_eded75cac9d206::t_1ea4e568fd1037 1-95
+.tests/cloudflare/upstream.conf
+  s_eded75cac9d206::t_6b770b79a73dc1 1-10
+AGENTS.md
+  s_eded75cac9d206::t_fc21193476bdcd 41,107-111,126
+cloudflare/README.md
+  s_eded75cac9d206::t_8a837b9d69a9c7 8,29,31-32,35-36,44-55,64,71-76,81-85,92,98-106,109-110,121-124,129-144,153-204,210,212-218,221,225,230,239-241,254,260,273,275,294-483,486,490-571,575-587,593-598,603-608,610-633,635-642,646-650,656-658,666-674,678-679
+cloudflare/cloudflare.lua
+  s_eded75cac9d206::t_2985723810bfac 1,21,31-32,37-38,40,42-43,45,48-49,51-58,83,109-115,120-121,131,134-147,150-151,153-154,158,160-164,166-168,170-197,214,226-275,291-296,327-352,359-367,379-393,395-399,403-404,418-419,421-425,427,431,439
+cloudflare/cloudflare_helpers.lua
+  s_eded75cac9d206::t_5bc35ce9200e01 7-43,54-77,94-96,98-108,110
+cloudflare/confs/default-server-http/cloudflare.conf
+  s_eded75cac9d206::t_0721dff6ae33eb 3-10
+cloudflare/confs/server-http/cloudflare-ssl.conf
+  s_eded75cac9d206::t_02dd33e38cb565 2-3,5-19,21-22
+cloudflare/confs/server-http/cloudflare.conf
+  s_eded75cac9d206::t_6e4d63829ffbc6 3-12
+cloudflare/confs/server-stream/cloudflare.conf
+  s_eded75cac9d206::t_36a437397c01a9 3-4,7-13
+cloudflare/data/aop_ca.pem
+  s_eded75cac9d206::t_022d28c540b95d 1-35
+cloudflare/data/installed.conf
+  s_eded75cac9d206::t_6f64d6afc3817a 1-2
+cloudflare/data/trusted_ips.conf
+  s_eded75cac9d206::t_25906b5b47c55a 1-26
+cloudflare/docs/diagram.mmd
+  s_eded75cac9d206::t_6b2d93a05cec34 3,24,26-27,30-31,39-50,59
+cloudflare/jobs/cf-aop-ca-download.py
+  s_eded75cac9d206::t_e2cd38d24ac664 3,6,10,18,31-32,36-64,84-90,99-107,110,119-135
+cloudflare/jobs/cf-edge-ban-rule.py
+  s_eded75cac9d206::t_6b08d9ef671471 1-271
+cloudflare/jobs/cf-edge-ban-sync.py
+  s_eded75cac9d206::t_7674ecf26c7bdc 3,5,7,10,14,16,20-21,24-26,29-31,34-144,146-153,155-171,174-246,255-256,266,269-271,277-299,301-317,320
+cloudflare/jobs/cf-manage-aop-certs.py
+  s_eded75cac9d206::t_a819fd399cd10c 1-366
+cloudflare/jobs/cf-manage-origin-certs.py
+  s_eded75cac9d206::t_217fadca90cbc5 3-4,10,14,16,19-20,22,24-25,29-32,35,37-59,63-66,68,70-72,74-78,81-103,105-118,121-140,142-221,223-235,238-250,252-254,256-258,260-264,270-278
+cloudflare/jobs/cf-trusted-ips-download.py
+  s_eded75cac9d206::t_2bc65b1b6fc462 5,8-9,13,21-22,33-34,40-42,44-46,77-80,83,85-86,91-95,97-128
+cloudflare/jobs/cf-zone-status.py
+  s_eded75cac9d206::t_60ae1fc74d0f7c 1-152
+cloudflare/jobs/cloudflare_client.py
+  s_eded75cac9d206::t_dc74ffea5e670a 1-126
+cloudflare/jobs/cloudflare_helpers.py
+  s_eded75cac9d206::t_4027b62708aded 10-12,14,31-32,38-41,43,56-97,100-103,111-122,129-130
+cloudflare/jobs/cloudflare_ranges_helpers.py
+  s_eded75cac9d206::t_67e88078459b35 1-32
+cloudflare/plugin.json
+  s_eded75cac9d206::t_00cea9851b0e2f 29,77,79,141,150,152,159,161,166-175,179,181,188,190,197,206,212,215-224,229-237,245,256-263,269-281
+cloudflare/ui/actions.py
+  s_eded75cac9d206::t_01e508176acfa9 1-11,13-17,19,21-172,174-275,277-310,312-912,914-920,922-927,929-965,969-972
+cloudflare/ui/locales/ar.json
+  s_eded75cac9d206::t_1caccdb23301dc 1-432
+cloudflare/ui/locales/bn.json
+  s_eded75cac9d206::t_3262577553e7da 1-432
+cloudflare/ui/locales/br.json
+  s_eded75cac9d206::t_ce2a32481537f1 1-432
+cloudflare/ui/locales/de.json
+  s_eded75cac9d206::t_aaecb9f50095f1 1-432
+cloudflare/ui/locales/en.json
+  s_eded75cac9d206::t_0ba8aaad41cc56 1-432
+cloudflare/ui/locales/es.json
+  s_eded75cac9d206::t_6a5803686eb30d 1-432
+cloudflare/ui/locales/fr.json
+  s_eded75cac9d206::t_586810f60738b1 1-432
+cloudflare/ui/locales/hi.json
+  s_eded75cac9d206::t_c9dba6313279de 1-432
+cloudflare/ui/locales/id.json
+  s_eded75cac9d206::t_d26ec9b29c985d 1-432
+cloudflare/ui/locales/it.json
+  s_eded75cac9d206::t_03f13fa9440ba0 1-432
+cloudflare/ui/locales/ja.json
+  s_eded75cac9d206::t_0115ed61387cb8 1-432
+cloudflare/ui/locales/ko.json
+  s_eded75cac9d206::t_84736f1c05f116 1-432
+cloudflare/ui/locales/pl.json
+  s_eded75cac9d206::t_cb60e1a01827cb 1-432
+cloudflare/ui/locales/pt.json
+  s_eded75cac9d206::t_7446bb7519ede1 1-432
+cloudflare/ui/locales/ru.json
+  s_eded75cac9d206::t_b05dffa1ce6086 1-432
+cloudflare/ui/locales/tl.json
+  s_eded75cac9d206::t_27feb90439107f 1-432
+cloudflare/ui/locales/tr.json
+  s_eded75cac9d206::t_2cf06ad1972fb6 1-432
+cloudflare/ui/locales/tw.json
+  s_eded75cac9d206::t_69f3ab816a03d5 1-432
+cloudflare/ui/locales/ur.json
+  s_eded75cac9d206::t_ca696a3dd6eca4 1-432
+cloudflare/ui/locales/zh.json
+  s_eded75cac9d206::t_588a21791e19ee 1-432
+cloudflare/ui/template.html
+  s_eded75cac9d206::t_bd299d0c07047c 1-846
+spec/cloudflare_certificates_spec.lua
+  s_eded75cac9d206::t_8dc745093ce7db 1-105
+spec/cloudflare_helpers_spec.lua
+  s_eded75cac9d206::t_5dddb19e4adb23 6-97,109-115,117-123,143-164,171-208
+tests/conftest.py
+  s_eded75cac9d206::t_0d9ba5f04b62a4 1-3,7-8,23-26
+tests/fake_scheduler.py
+  s_eded75cac9d206::t_37004ac251246d 1-124
+tests/test_cloudflare_aop_certs.py
+  s_eded75cac9d206::t_bfe3e26f5e84cb 1-873
+tests/test_cloudflare_ban_rule.py
+  s_eded75cac9d206::t_6ceadd7cb74bab 1-729
+tests/test_cloudflare_client.py
+  s_eded75cac9d206::t_747f3655b4aaa9 1-110
+tests/test_cloudflare_helpers.py
+  s_eded75cac9d206::t_825a8617113f2a 30-36
+tests/test_cloudflare_jobs.py
+  s_eded75cac9d206::t_fbf6b79574c5de 1-1068
+tests/test_cloudflare_ranges.py
+  s_eded75cac9d206::t_7b6e9850b11583 1-414
+tests/test_cloudflare_ui.py
+  s_eded75cac9d206::t_15c96e939f9500 1-2026
+tests/test_cloudflare_zone_status.py
+  s_eded75cac9d206::t_a124094af7c81c 1-261
+tests/test_job_delivery_contract.py
+  s_eded75cac9d206::t_6c084b90f82628 20,22-25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "81969eee7319a347ae5fb0256e1e4b50ec8b9876",
+  "prompts": {},
+  "sessions": {
+    "s_eded75cac9d206": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6cdcba4c-98b3-4741-8ee1-fa4dbf06b29a",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "AGASSEAU Alexandre <alexandre.agasseau@youkyi.fr>"
+    }
+  }
+}
