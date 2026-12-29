@@ -1,0 +1,27 @@
+cloudflare/cloudflare.lua
+  s_610dfb4e2a7279::t_1a03472c725925 267-275
+cloudflare/jobs/cf-manage-origin-certs.py
+  s_610dfb4e2a7279::t_7ac3ac57e180a3 29-31,40,60,100,162-179,193,231,263-272
+spec/cloudflare_certificates_spec.lua
+  s_610dfb4e2a7279::t_0ceb7e9074bf96 5,36-37,49-56,91,108-117
+tests/test_cloudflare_jobs.py
+  s_610dfb4e2a7279::t_9d665ec86a1f7d 23,70-71,81,113,143,160,187,193,197-275,280,345,488
+tests/test_cloudflare_ui.py
+  s_610dfb4e2a7279::t_25083796eeafdf 127,1660
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ef7757ef92b02de383b736f86a3b7470febb7b4e",
+  "prompts": {},
+  "sessions": {
+    "s_610dfb4e2a7279": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bbcee4c8-543d-45d4-a034-68551ad1499d",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "AGASSEAU Alexandre <alexandre.agasseau@youkyi.fr>"
+    }
+  }
+}
